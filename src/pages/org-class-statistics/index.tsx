@@ -26,7 +26,7 @@ export function OrgClassStatisticsPage() {
     return <ErrorView message={error.message} onRetry={() => refetch()} />
   }
 
-  if (!data || data.length === 0) {
+  if (!data || data?.length === 0) {
     return <EmptyView />
   }
   return (

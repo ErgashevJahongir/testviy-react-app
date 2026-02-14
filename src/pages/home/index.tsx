@@ -34,7 +34,7 @@ export function HomePage() {
     return <ErrorView message={error.message} onRetry={() => refetch()} />
   }
 
-  if (!data || (data.regions.length === 0 && data.overall.users_count === 0)) {
+  if (!data || (data.regions?.length === 0 && data.overall.users_count === 0)) {
     return <EmptyView />
   }
 

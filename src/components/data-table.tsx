@@ -28,7 +28,7 @@ export function DataTable<T>({ columns, data, getRowId }: DataTableProps<T>) {
           </TableRow>
         </TableHeader>
         <TableBody>
-          {data.length ? (
+          {data?.length ? (
             data.map((item, rowIndex) => (
               <TableRow key={getRowId ? getRowId(item) : rowIndex}>
                 {columns.map((column, colIndex) => (
